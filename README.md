@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| **98** sites no ar como prévia | um por negócio, cada um com tema, cores e texto próprios |
+| **98** sites no ar como prévia | de 100 negócios na lista de prospecção, um por negócio, cada um com tema, cores e texto próprios |
 | **100** negócios na lista de prospecção | montada com IA a partir de ramos e bairros escolhidos |
 | **21** colunas por negócio | de contatos e nota no Google à mensagem de abordagem própria |
 | **1** comando por site | um arquivo de dados entra, a pasta do site sai pronta |
@@ -84,7 +84,7 @@ flowchart LR
 ### Achar negócio sem site, um por um, toma o dia
 **Decisão:** A lista é montada numa pesquisa com IA conduzida passo a passo: escolho os ramos e os bairros, a IA procura no Google e no Instagram, descarta quem já tem site funcional e anota o que não conseguiu confirmar.
 
-**Resultado:** 100 negócios com contato, situação do site e mensagem de abordagem própria, e cada dúvida marcada na coluna de notas em vez de ir errada para a conversa.
+**Resultado:** 100 negócios na lista, 98 com prévia no ar, com contato, situação do site e mensagem de abordagem própria, e cada dúvida marcada na coluna de notas em vez de ir errada para a conversa.
 
 ### Fazer um site por vez não escala
 **Decisão:** Separei o que muda de um negócio para outro (dados e tema) do que é igual em todos (estrutura, estilo base, movimento). Um gerador monta o site a partir dos dados.
@@ -131,7 +131,7 @@ flowchart LR
 <summary>Como os números foram contados</summary>
 
 - **98 sites e 98 imagens:** publicações conferidas no ar e capturas montadas, uma por pasta do repositório.
-- **100 negócios e 21 colunas:** linhas e colunas da planilha de prospecção.
+- **100 negócios e 21 colunas:** linhas e colunas da planilha de prospecção, 98 deles com prévia no ar.
 - **8 etapas:** situações do funil no código do controle.
 - **14 passos:** marcações do checklist de cada cliente.
 
